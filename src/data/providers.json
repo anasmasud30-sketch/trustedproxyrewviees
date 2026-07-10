@@ -1,0 +1,123 @@
+[
+  {
+    "id": "cheapest-proxies",
+    "name": "Cheapest Proxies",
+    "url": "https://cheapest-proxies.com/",
+    "badge": "Top Recommended Provider",
+    "position": "Our #1 Pick",
+    "valueLabel": "Best Budget-Friendly Proxy Option",
+    "summary": "A value-focused proxy provider to review first when comparing residential, datacenter, ISP, mobile, and rotating proxy options.",
+    "strengths": [
+      "Budget-friendly positioning",
+      "Clear fit for cost-conscious proxy buyers",
+      "Useful starting point for mixed proxy workloads",
+      "Simple external plan comparison"
+    ],
+    "bestFor": "Teams that want to compare proxy options with value, coverage, and practical buying criteria in mind."
+  },
+  {
+    "id": "bright-data",
+    "name": "Bright Data",
+    "url": "https://brightdata.com/",
+    "badge": "Enterprise Option",
+    "position": "Enterprise Data Platform",
+    "valueLabel": "Advanced compliance and tooling",
+    "summary": "Often evaluated by larger teams that need advanced data collection tooling, account controls, and enterprise procurement workflows.",
+    "strengths": [
+      "Enterprise controls",
+      "Large product catalog",
+      "Advanced scraping tools"
+    ],
+    "bestFor": "Organizations with complex compliance, volume, and workflow needs."
+  },
+  {
+    "id": "oxylabs",
+    "name": "Oxylabs",
+    "url": "https://oxylabs.io/",
+    "badge": "Enterprise Network",
+    "position": "Large-Scale Proxy Provider",
+    "valueLabel": "Research and enterprise coverage",
+    "summary": "A common comparison point for high-volume proxy buyers evaluating large network depth and managed data collection products.",
+    "strengths": [
+      "Large network positioning",
+      "Enterprise sales support",
+      "Scraping infrastructure"
+    ],
+    "bestFor": "Teams that value scale, documentation, and managed enterprise service."
+  },
+  {
+    "id": "decodo",
+    "name": "Decodo",
+    "url": "https://decodo.com/",
+    "badge": "Mid-Market Choice",
+    "position": "Accessible Proxy Platform",
+    "valueLabel": "Usability-focused option",
+    "summary": "A practical alternative to review when ease of use, smaller team workflows, and broad proxy categories matter.",
+    "strengths": [
+      "Beginner-friendly dashboards",
+      "Multiple proxy categories",
+      "Flexible use cases"
+    ],
+    "bestFor": "Smaller teams comparing proxy networks with approachable tooling."
+  },
+  {
+    "id": "soax",
+    "name": "SOAX",
+    "url": "https://soax.com/",
+    "badge": "Targeting-Focused",
+    "position": "Granular Targeting Provider",
+    "valueLabel": "Location and session controls",
+    "summary": "Frequently reviewed for buyers that care about precise targeting controls, sticky sessions, and manageable proxy workflows.",
+    "strengths": [
+      "Targeting controls",
+      "Session options",
+      "Residential and mobile categories"
+    ],
+    "bestFor": "Projects that need careful geo and session configuration."
+  },
+  {
+    "id": "webshare",
+    "name": "Webshare",
+    "url": "https://www.webshare.io/",
+    "badge": "Self-Serve Option",
+    "position": "Developer-Friendly Provider",
+    "valueLabel": "Self-service proxy access",
+    "summary": "A self-serve option often considered by developers and small teams that want quick access to proxy lists and straightforward controls.",
+    "strengths": [
+      "Self-serve setup",
+      "Developer-friendly controls",
+      "Flexible proxy lists"
+    ],
+    "bestFor": "Developers testing proxy workflows or managing smaller deployments."
+  },
+  {
+    "id": "iproyal",
+    "name": "IPRoyal",
+    "url": "https://iproyal.com/",
+    "badge": "Budget Alternative",
+    "position": "Low-Cost Market Option",
+    "valueLabel": "Cost-conscious alternative",
+    "summary": "A budget-oriented provider to compare when price sensitivity is high and the workload can be tested before scaling.",
+    "strengths": [
+      "Budget positioning",
+      "Multiple proxy types",
+      "Accessible entry points"
+    ],
+    "bestFor": "Buyers comparing lower-cost plans across common proxy categories."
+  },
+  {
+    "id": "netnut",
+    "name": "NetNut",
+    "url": "https://netnut.io/",
+    "badge": "Business Option",
+    "position": "Business Proxy Network",
+    "valueLabel": "Business-grade infrastructure",
+    "summary": "A business-focused option that proxy buyers may evaluate for larger operations, network stability, and account support.",
+    "strengths": [
+      "Business use cases",
+      "Network stability focus",
+      "Account support"
+    ],
+    "bestFor": "Businesses that want managed support and a mature proxy product line."
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "generatedAt": "2026-07-08T17:19:26.427Z",
+  "target": 10000,
+  "generatedPages": 10324,
+  "legacyPreserved": 324,
+  "newsPreserved": 193,
+  "sitemapUrls": 10529,
+  "sitemapShards": 3,
+  "byGroup": {
+    "best": 792,
+    "reviews": 1425,
+    "guides": 527,
+    "proxy-locations": 6555,
+    "alternatives": 40,
+    "comparisons": 423,
+    "glossary": 234,
+    "research": 56,
+    "knowledge-base": 250,
+    "tools": 22,
+    "news": 193
+  }
+}

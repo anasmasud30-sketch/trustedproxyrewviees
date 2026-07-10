@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-06-13T19:46:38.444Z",
+  "csvPath": "C:\\Users\\anasr\\Downloads\\pages.csv",
+  "csvRows": 576,
+  "generatedPageCount": 571,
+  "skippedUtilityRows": 5,
+  "routeGroups": [
+    "alternatives",
+    "best",
+    "comparisons",
+    "glossary",
+    "guides",
+    "knowledge-base",
+    "news",
+    "proxy-locations",
+    "research",
+    "reviews",
+    "tools"
+  ],
+  "homepageSeoSections": 25,
+  "headerNavLinksPerGeneratedPage": 571,
+  "sitemapUrlCount": 805,
+  "siteUrl": "https://trustedproxyreviews.com"
+}
